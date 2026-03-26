@@ -1,0 +1,5 @@
+echo "yolo11m.pt" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo ".venv/" >> .gitignore
+echo "venv/" >> .gitignore
+echo "*.pyc" >> .gitignore
